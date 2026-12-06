@@ -1,0 +1,31 @@
+{
+    "schema":  2,
+    "stack_version":  "20261206-035231",
+    "generated_at":  "2026-12-06T11:53:21+08:00",
+    "components":  {
+                       "klipper":  {
+                                       "version":  "woloong-v0.13.0-840-1",
+                                       "repo":  "Woloong-DS/Woloong-klipper",
+                                       "ref":  "woloong-v0.13.0-840-1",
+                                       "pin":  "55b24ca66bb7b095d29821f6362961d47842a1ad",
+                                       "bundle_url":  "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/839378782",
+                                       "bundle_sha256":  "525abbf0ca7c215e0ee3ae1278a06d071a77e9cf78ada786cef3a6d4f2083ae1"
+                                   },
+                       "moonraker":  {
+                                         "version":  "woloong-v0.11.0-8-1",
+                                         "repo":  "Woloong-DS/Woloong-Moonraker",
+                                         "ref":  "woloong-v0.11.0-8-1",
+                                         "pin":  "690c15f7754e3a3ba7e7929436934f8b60bd92a0",
+                                         "bundle_url":  "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/839380157",
+                                         "bundle_sha256":  "8b3a05781d1c126dedda7b0d019061b6ce7debf5671b7b5c8e89e46bad87c456"
+                                     },
+                       "kiauh":  {
+                                     "version":  "woloong-v6.3.3-1-20261206-1200",
+                                     "repo":  "Woloong-DS/Woloong-kiauh",
+                                     "ref":  "woloong-v6.3.3-1-20261206-1200",
+                                     "pin":  "6b682e27d9d0d97c3f4ef42d823aa5777b95ac34",
+                                     "bundle_url":  "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/839380331",
+                                     "bundle_sha256":  "feffa6f9a86beb68a61051a97e6fd3804a81d92a122b06b7d7481992516fea1b"
+                                 }
+                   }
+}
