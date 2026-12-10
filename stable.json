@@ -1,31 +1,31 @@
 {
   "schema": 2,
-  "stack_version": "20261209-2931",
-  "generated_at": "2026-12-09T15:16:57+0800",
+  "stack_version": "20261210-2932",
+  "generated_at": "2026-12-10T13:26:37+0800",
   "components": {
     "klipper": {
       "version": "woloong-v0.13.0-840-1",
       "repo": "Woloong-DS/Woloong-klipper",
       "ref": "woloong-v0.13.0-840-1",
       "pin": "55b24ca66bb7b095d29821f6362961d47842a1ad",
-      "bundle_url": "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/854223724",
-      "bundle_sha256": "3f690e640c64c6fd3e5bbc3f6825ce35224baf55b91bbce1c381e0afa3e45b6c"
+      "bundle_url": "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/858828242",
+      "bundle_sha256": "7d9af8d17d00d9a5b274af402fd43afea701a2ae6380b066a862d1031b50c4af"
     },
     "moonraker": {
       "version": "woloong-v0.11.0-8-1",
       "repo": "Woloong-DS/Woloong-Moonraker",
       "ref": "woloong-v0.11.0-8-1",
       "pin": "690c15f7754e3a3ba7e7929436934f8b60bd92a0",
-      "bundle_url": "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/854225501",
-      "bundle_sha256": "54f5cacd4dc7e8395b8a779f9b55aab746efd8c5c3966bb0682267f9405a1858"
+      "bundle_url": "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/858829404",
+      "bundle_sha256": "1dbc2ce917752705cf295671a1f73cd823fc4d440769dfc9818ae5a32a5c595c"
     },
     "kiauh": {
-      "version": "woloong-v6.3.3-1-20261209-1530",
+      "version": "woloong-v6.3.3-1-20261210-1325",
       "repo": "Woloong-DS/Woloong-kiauh",
-      "ref": "woloong-v6.3.3-1-20261209-1530",
-      "pin": "9e364c2cf6ab273a63dc9f5cfccf684276e32d47",
-      "bundle_url": "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/854225870",
-      "bundle_sha256": "01edbcd16eff8107d7ece8997a1d6da76083c4dbe1432d5d2f45ccdc911cb33b"
+      "ref": "woloong-v6.3.3-1-20261210-1325",
+      "pin": "68aa0f69d1ffbc0afc179c857441abdf5a2f305b",
+      "bundle_url": "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/858829615",
+      "bundle_sha256": "6a3850eef6abd4299c19e16711d989d21a3d22abe2701e7c187c4b59cca235d2"
     }
   }
 }
