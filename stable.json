@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "stack_version": "20261215-154015",
-  "generated_at": "2026-12-15T15:40:18+0000",
+  "stack_version": "20261217-064144",
+  "generated_at": "2026-12-17T06:41:56+0000",
   "components": {
     "klipper": {
       "version": "woloong-v0.14.0-43-1",
       "repo": "Woloong-DS/Woloong-klipper",
       "ref": "woloong-v0.14.0-43-1",
       "pin": "7f2aaf7c49235b09e5881b7ff4b1144f52915e1e",
-      "bundle_url": "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/885746399",
+      "bundle_url": "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/894428443",
       "bundle_sha256": "75f98e7f86376a2aa1a6d2c1f685111ceec7f0dc69ecdd3496d3a6a2db9f9ae2"
     },
     "moonraker": {
@@ -16,15 +16,16 @@
       "repo": "Woloong-DS/Woloong-Moonraker",
       "ref": "woloong-v0.11.0-23-1",
       "pin": "f14fcbf5907e9288168ac952bf4c018ed822a302",
-      "bundle_url": "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/885746594",
+      "bundle_url": "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/894428610",
       "bundle_sha256": "78841d69f3331af993e54de126c4f17fc545a4c417a30a2fdae516c4f7a3f4e3"
     },
     "kiauh": {
-      "version": "woloong-v6.3.4-1-20261215-2325",
-      "ref": "woloong-v6.3.4-1-20261215-2325",
-      "pin": "58e912e59ac4937636a81cebeefaa0f6174d4501",
-      "bundle_url": "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/885822066",
-      "bundle_sha256": "4a13966dc76087780af584497fc13a1a812c1515fb5e0e258fba1dee28388050"
+      "version": "woloong-v6.3.4-1-20261217-1445",
+      "repo": "Woloong-DS/Woloong-kiauh",
+      "ref": "woloong-v6.3.4-1-20261217-1445",
+      "pin": "13a3ab4824991ec19a2c03f538cea62ec3e4d2ea",
+      "bundle_url": "https://api.github.com/repos/Woloong-DS/Woloong-bundle/releases/assets/894428725",
+      "bundle_sha256": "8e1c024532ca5b19d49b4cc6e9c4d60f79f218d4cb71953efe83a64941983e11"
     }
   }
 }
